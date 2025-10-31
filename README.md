@@ -2,6 +2,15 @@
 
 Sistema completo de gestão de consultório desenvolvido em PHP com MySQL, oferecendo uma interface limpa e profissional para gerenciar atendimentos, supervisões e reuniões.
 
+## ✨ Características Técnicas
+
+- ✅ **Código leve e otimizado**
+- ✅ **Zero dependências externas** (sem CDNs, bibliotecas externas ou frameworks)
+- ✅ **PHP nativo** (sem frameworks como Laravel, CodeIgniter, etc.)
+- ✅ **JavaScript vanilla** (sem jQuery, Bootstrap, React, etc.)
+- ✅ **CSS puro** (sem frameworks como Bootstrap, Tailwind, etc.)
+- ✅ **100% funcional offline** (após configurar o banco de dados)
+
 ## 📋 Características
 
 - ✅ Interface limpa e profissional
@@ -215,7 +224,7 @@ O sistema utiliza uma paleta de cores suave e profissional:
 - **Banco de Dados:** MySQL
 - **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
 - **Servidor:** Apache (XAMPP)
-- **Fonte:** Google Fonts (Nunito)
+- **Fonte:** Fontes do sistema (sem dependências externas)
 
 ## 📄 Licença
 
