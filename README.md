@@ -239,5 +239,3 @@ Para problemas ou dúvidas sobre o projeto, verifique:
 
 ---
 
-**Desenvolvido com ❤️ para facilitar a gestão de consultórios**
-
